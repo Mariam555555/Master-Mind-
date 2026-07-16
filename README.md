@@ -41,7 +41,7 @@ To run this game on your own machine, follow these steps:
 1. **Clone the repository:**
    Open your terminal or command prompt and run:
    ```bash
-   git clone [حطي لينك البروجيكت بتاعك هنا]
+   git clonne [https://github.com/Mariam555555/Master-Mind-.git]
 (Alternatively, you can click the green Code button at the top of this page and select Download ZIP, then extract it).
 
 Open the Project:
