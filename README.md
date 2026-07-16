@@ -16,7 +16,7 @@ A clean, custom User Interface built with Java Swing. It features clear game ins
 <img width="1222" height="742" alt="Screenshot 2026-07-16 230137" src="https://github.com/user-attachments/assets/7f6e871e-7055-41d9-ac9a-b48308ac1239" />
 
 ### 🏆 Winning State & Logic Validation
-The game accurately evaluates the player's input against the secret colors. This state demonstrates exact color matching (Red Dots) and displays the success feedback
+The game accurately evaluates the player's input against the secret colors. This state demonstrates exact color matching and displays the success feedback
 <img width="1212" height="743" alt="Screenshot 2026-07-16 230335" src="https://github.com/user-attachments/assets/3679dc6d-5a41-4137-9dd0-372722e5dc78" />
 
 ### ❌ Game Over & State Management
